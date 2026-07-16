@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прилавок — Маркетплейс</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">🛒 Прилавок</div>
+            <div class="search-bar">
+                <input type="text" placeholder="Поиск товаров...">
+                <button>Найти</button>
+            </div>
+            <nav class="user-actions">
+                <button id="cartBtn" class="btn-primary">Корзина (<span id="cartCount">0</span>)</button>
+                <button id="authBtn" class="btn-secondary">Войти</button>
+                <button id="profileBtn" class="btn-secondary hidden">Профиль</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Каталог товаров</h2>
+        <div class="catalog-grid" id="catalog"></div>
+    </main>
+
+    <div id="authModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('authModal')">&times;</span>
+            <h2>Вход в систему</h2>
+            <div class="form-group">
+                <label>Логин (test):</label>
+                <input type="text" id="loginInput" class="full-width">
+            </div>
+            <div class="form-group">
+                <label>Пароль (1234):</label>
+                <input type="password" id="passwordInput" class="full-width">
+            </div>
+            <button class="btn-primary full-width mt-1" onclick="handleLogin()">Войти</button>
+            <p id="authError" class="error-msg hidden">Неверный логин или пароль!</p>
+        </div>
+    </div>
+
+    <div id="profileModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('profileModal')">&times;</span>
+            <h2>Личный кабинет</h2>
+            
+            <div class="profile-section">
+                <h3>Мои карты</h3>
+                <div id="savedCardsList"></div>
+                <div class="add-card-form mt-1">
+                    <input type="text" id="newCardNumber" placeholder="Номер карты (16 цифр)" maxlength="16">
+                    <button class="btn-secondary" onclick="addCard()">Привязать карту</button>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="profile-section mt-1">
+                <h3>История заказов</h3>
+                <div id="orderHistoryList"></div>
+            </div>
+
+            <button class="btn-secondary full-width mt-1" onclick="handleLogout()">Выйти</button>
+        </div>
+    </div>
+
+    <div id="cartModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('cartModal')">&times;</span>
+            <h2>Ваша корзина</h2>
+            
+            <div id="cartItems" class="cart-items"></div>
+
+            <div class="cart-summary">
+                <p>Количество товаров: <span id="totalQty">0</span> шт.</p>
+                <p>Общий вес: <span id="totalWeight">0.0</span> кг.</p>
+                <h3>Стоимость доставки: <span id="deliveryCost">0</span> руб.</h3>
+                <h3>Итого: <span id="totalPrice">0</span> руб.</h3>
+            </div>
+
+            <div class="checkout-section">
+                <label>Время доставки:</label>
+                <select id="deliveryTime" class="full-width">
+                    <option value="" disabled selected>Выберите интервал</option>
+                    <option value="07:00">07:00</option>
+                    <option value="08:00">08:00</option>
+                    <option value="20:00">20:00</option>
+                    <option value="21:00">21:00</option>
+                </select>
+
+                <label class="mt-1">Способ оплаты:</label>
+                <select id="paymentMethod" class="full-width">
+                    <option value="new">Новая карта (ввести при оплате)</option>
+                </select>
+
+                <button
+
+
+ass="btn-primary full-width mt-1" id="checkoutBtn">Оплатить заказ</button>
+                <p id="checkoutError" class="error-msg hidden">Заполните все данные!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> cl
