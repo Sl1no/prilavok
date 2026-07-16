@@ -1,26 +1,26 @@
-// Расширенная база товаров (21 продукт) с реальными ссылками на изображения
+// Расширенная база товаров (21 продукт) с локальными путями к изображениям
 const products = [
-    { id: 1, name: "Молоко фермерское 3.2%", price: 85, weight: 1.0, image: "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=400&q=80" },
-    { id: 2, name: "Хлеб зерновой свежий", price: 60, weight: 0.4, image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80" },
-    { id: 3, name: "Сыр Гауда полутвердый", price: 290, weight: 0.3, image: "https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&w=400&q=80" },
-    { id: 4, name: "Яблоки красные сезонные", price: 120, weight: 1.0, image: "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=400&q=80" },
-    { id: 5, name: "Томаты на ветке", price: 190, weight: 0.5, image: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80" },
-    { id: 6, name: "Огурцы короткоплодные", price: 140, weight: 0.5, image: "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?auto=format&fit=crop&w=400&q=80" },
-    { id: 7, name: "Яйца куриные C0 (10 шт)", price: 115, weight: 0.6, image: "https://images.unsplash.com/photo-1516448424440-9dbca97779c1?auto=format&fit=crop&w=400&q=80" },
-    { id: 8, name: "Масло сливочное 82.5%", price: 180, weight: 0.2, image: "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=400&q=80" },
-    { id: 9, name: "Куриное филе охлажденное", price: 350, weight: 0.8, image: "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=400&q=80" },
-    { id: 10, name: "Стейк из говядины", price: 590, weight: 0.4, image: "https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&w=400&q=80" },
-    { id: 11, name: "Стейк лосося охлажденный", price: 890, weight: 0.3, image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80" },
-    { id: 12, name: "Картофель молодой", price: 65, weight: 1.5, image: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80" },
-    { id: 13, name: "Морковь мытая", price: 55, weight: 1.0, image: "https://images.unsplash.com/photo-1598170845058-32b996a6bd37?auto=format&fit=crop&w=400&q=80" },
-    { id: 14, name: "Бананы импортные", price: 140, weight: 1.2, image: "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=400&q=80" },
-    { id: 15, name: "Апельсины сочные", price: 160, weight: 1.0, image: "https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=400&q=80" },
-    { id: 16, name: "Кофе молотый Arabica", price: 450, weight: 0.25, image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=80" },
-    { id: 17, name: "Чай черный листовой", price: 210, weight: 0.1, image: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=400&q=80" },
-    { id: 18, name: "Шоколад темный 75%", price: 130, weight: 0.09, image: "https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=400&q=80" },
-    { id: 19, name: "Макароны твердых сортов", price: 95, weight: 0.45, image: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=400&q=80" },
-    { id: 20, name: "Рис длиннозерный", price: 110, weight: 0.8, image: "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80" },
-    { id: 21, name: "Мед натуральный цветочный", price: 320, weight: 0.35, image: "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=400&q=80" }
+    { id: 1, name: "Молоко фермерское 3.2%", price: 85, weight: 1.0, image: "images/milk.jpg" },
+    { id: 2, name: "Хлеб зерновой свежий", price: 60, weight: 0.4, image: "images/bread.jpg" },
+    { id: 3, name: "Сыр Гауда полутвердый", price: 290, weight: 0.3, image: "images/cheese.jpg" },
+    { id: 4, name: "Яблоки красные сезонные", price: 120, weight: 1.0, image: "images/apples.jpg" },
+    { id: 5, name: "Томаты на ветке", price: 190, weight: 0.5, image: "images/tomatoes.jpg" },
+    { id: 6, name: "Огурцы короткоплодные", price: 140, weight: 0.5, image: "images/cucumbers.jpg" },
+    { id: 7, name: "Яйца куриные C0 (10 шт)", price: 115, weight: 0.6, image: "images/eggs.jpg" },
+    { id: 8, name: "Масло сливочное 82.5%", price: 180, weight: 0.2, image: "images/butter.jpg" },
+    { id: 9, name: "Куриное филе охлажденное", price: 350, weight: 0.8, image: "images/chicken.jpg" },
+    { id: 10, name: "Стейк из говядины", price: 590, weight: 0.4, image: "images/beef_steak.jpg" },
+    { id: 11, name: "Стейк лосося охлажденный", price: 890, weight: 0.3, image: "images/salmon_steak.jpg" },
+    { id: 12, name: "Картофель молодой", price: 65, weight: 1.5, image: "images/potatoes.jpg" },
+    { id: 13, name: "Морковь мытая", price: 55, weight: 1.0, image: "images/carrots.jpg" },
+    { id: 14, name: "Бананы импортные", price: 140, weight: 1.2, image: "images/bananas.jpg" },
+    { id: 15, name: "Апельсины сочные", price: 160, weight: 1.0, image: "images/oranges.jpg" },
+    { id: 16, name: "Кофе молотый Arabica", price: 450, weight: 0.25, image: "images/coffee.jpg" },
+    { id: 17, name: "Чай черный листовой", price: 210, weight: 0.1, image: "images/tea.jpg" },
+    { id: 18, name: "Шоколад темный 75%", price: 130, weight: 0.09, image: "images/chocolate.jpg" },
+    { id: 19, name: "Макароны твердых сортов", price: 95, weight: 0.45, image: "images/pasta.jpg" },
+    { id: 20, name: "Рис длиннозерный", price: 110, weight: 0.8, image: "images/rice.jpg" },
+    { id: 21, name: "Мед натуральный цветочный", price: 320, weight: 0.35, image: "images/honey.jpg" }
 ];
 
 let cart = [];
